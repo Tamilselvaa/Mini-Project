@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1 id="a"> 🐘 Random Background color picker 🐘</h1>
+        <button id="b">Click me</button>
+        <p id="c">Danceing Rose 🌈 </p>
+           </center>    
+        <script>
+            document.getElementById("b").addEventListener("click", function() {
+                const colors = ["red", "blue", "green", "yellow", "purple", "orange","purple","brown","black","pick","gray","light green"];
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                document.body.style.backgroundColor = randomColor;
+            });
+        </script>
+        <style>                                                                 
+          
+            #a{
+                color: #020902;
+            }
+            #b{
+                color: rgb(1, 42, 20);
+                border: none;
+                border-radius: 5px;
+            }
+
+            #c {
+                font-size: 20px;
+                color: #274776;
+            }
+            #a{
+                background: linear-gradient(red,orange,red);
+            }
+              #b:hover {
+                padding: 5px;
+                background-color: #008CBA;
+            }
+            
+
+        </style>
+</body>
+</html>
+   
